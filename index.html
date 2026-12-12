@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volar: insoles that learn how you move</title>
+<meta name="description" content="Scan your feet with your phone, wear a sensor insole that maps every step, then trade it in for a second pair rebuilt from your own data. Join the Volar waitlist.">
+<meta name="theme-color" content="#F3F4F8">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Volar: insoles that learn how you move">
+<meta property="og:description" content="A phone scan, a sensor insole that reads every step, and a second pair rebuilt from your own data.">
+<meta property="og:image" content="assets/hero-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Waitlist: set content to an endpoint that accepts POST {email, source} as JSON. Empty = preview mode. -->
+<meta name="volar:waitlist-endpoint" content="">
+<link rel="preload" as="image" href="assets/hero-poster.jpg" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-var.woff2" crossorigin>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Volar, back to top">volar<i aria-hidden="true"></i></a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#loop">How it works</a>
+    <a href="#app">The app</a>
+    <a href="#tune">Tune it</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <a class="btn" href="#join">Join waitlist</a>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="hero-h">
+  <div class="hero__panel">
+    <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-hidden="true" tabindex="-1">
+      <source src="assets/hero-m.mp4" type="video/mp4" media="(max-width:600px)">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__scrim"></div>
+    <button class="hero__pause" type="button" aria-pressed="false" aria-label="Pause background video">
+      <svg class="ic-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.6" height="12" rx="1"/><rect x="8.4" y="1" width="3.6" height="12" rx="1"/></svg>
+      <svg class="ic-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.2v11.6a.6.6 0 0 0 .9.5l9-5.8a.6.6 0 0 0 0-1L3.9.7a.6.6 0 0 0-.9.5z"/></svg>
+    </button>
+    <div class="hero__content" data-joinbox>
+      <h1 id="hero-h"><span class="ln"><span>Insoles that learn</span></span> <span class="ln"><span>how you move.</span></span></h1>
+      <p class="hero__sub">Scan your feet with your phone. Wear the first pair while its sensors map every step. Then trade it in for a second pair rebuilt from your own data.</p>
+      <form class="join" data-join novalidate>
+        <label class="sr" for="email-hero">Email address</label>
+        <input id="email-hero" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Email address" required>
+        <button class="btn btn--light" type="submit">Join waitlist</button>
+      </form>
+      <p class="join__done" role="status">You're on the list.</p>
+      <p class="join__note" data-join-note>First access to the opening production run. No payment today.</p>
+    </div>
+    <ol class="hero__loop tag" aria-hidden="true">
+      <li>Scan</li><li>Print</li><li>Read</li><li>Wear</li>
+    </ol>
+  </div>
+</section>
+
+<section class="say" aria-label="Why Volar" data-say style="--n:5">
+  <div class="say__stage">
+    <div class="say__imgs" aria-hidden="true">
+      <img class="say__img" src="assets/img/pressure-figure.jpg" width="736" height="920" loading="lazy" alt="" style="left:5%;--w:clamp(120px,16vw,260px)" data-y="1.05" data-t="2.0">
+      <img class="say__img" src="assets/img/step-a.jpg" width="985" height="1156" loading="lazy" alt="" style="right:6%;--w:clamp(110px,14vw,230px)" data-y="1.4" data-t="2.3">
+      <img class="say__img" src="assets/img/sole-map.jpg" width="568" height="800" loading="lazy" alt="" style="left:15%;--w:clamp(90px,11vw,180px)" data-y="1.9" data-t="2.7">
+      <img class="say__img" src="assets/img/lattice.jpg" width="1800" height="1040" loading="lazy" alt="" style="right:3%;--w:clamp(140px,17vw,290px)" data-y="2.3" data-t="3.0">
+      <img class="say__img" src="assets/img/stand-a.jpg" width="1015" height="1156" loading="lazy" alt="" style="left:3%;--w:clamp(110px,14vw,230px)" data-y="2.75" data-t="3.4">
+      <img class="say__img" src="assets/img/scan-mesh.jpg" width="900" height="960" loading="lazy" alt="" style="right:13%;--w:clamp(100px,13vw,210px)" data-y="3.15" data-t="3.7">
+      <img class="say__img" src="assets/img/step-b.jpg" width="1000" height="1156" loading="lazy" alt="" style="left:12%;--w:clamp(110px,14vw,230px)" data-y="3.6" data-t="4.1">
+    </div>
+    <p class="say__lines">
+      <span class="say__line">Every step leaves a pressure print.</span>
+      <span class="say__line">Where you land. How long you stay.</span>
+      <span class="say__line">What you favour when you're tired.</span>
+      <span class="say__line">A scan catches your foot standing still.</span>
+      <span class="say__line">Volar keeps reading while it moves.</span>
+    </p>
+    <p class="say__meta tag" aria-hidden="true"><span data-say-n>01</span><span class="say__bar"><i></i></span><span>05</span></p>
+  </div>
+</section>
+
+<section class="loop" id="loop" aria-labelledby="loop-h">
+  <div class="wrap loop__head">
+    <h2 id="loop-h" class="d2 press" data-press>Two pairs. One loop.</h2>
+    <p class="lede">The first pair is made from your shape. The second is made from how you move in it.</p>
+  </div>
+  <div class="wrap loop__track" data-story>
+    <ol class="loop__chapters">
+      <li class="ch is-on">
+        <span class="ch__n tag" aria-hidden="true">01 Scan</span>
+        <h3>Film your feet.</h3>
+        <p>Thirty seconds per foot with the phone you already own. The scan gets your shape to within a few millimetres: length, forefoot width, heel, and a first read of your arch.</p>
+        <p class="ch__meta tag">A good start. Not the whole story.</p>
+      </li>
+      <li class="ch">
+        <span class="ch__n tag" aria-hidden="true">02 First Pair</span>
+        <h3>Printed to fit. Wired to learn.</h3>
+        <p>Your First Pair is printed as a single lattice matched to your scan. Sealed inside each insole are 16 pressure sensors and a motion unit. It fits on day one, and from day one it's paying attention.</p>
+        <p class="ch__meta tag">Nothing to clip on. Nothing to remember.</p>
+      </li>
+      <li class="ch">
+        <span class="ch__n tag" aria-hidden="true">03 Read</span>
+        <h3>Every step becomes a map.</h3>
+        <p>Run, play, work a double shift. The app shows where you load, how long each foot stays down, and how left compares with right. Then it shows how your sport days differ from ordinary ones.</p>
+        <p class="ch__meta tag">Sample data shown</p>
+      </li>
+      <li class="ch">
+        <span class="ch__n tag" aria-hidden="true">04 Second Pair</span>
+        <h3>Then we rebuild it around you.</h3>
+        <p>After about six weeks the app has enough to say something useful. Sometimes that's "change nothing". Often it's a softer zone here, a deeper cup there. Send the First Pair back and we print your Second Pair from your own data.</p>
+        <p class="ch__meta tag">Old pair in. New pair out.</p>
+      </li>
+    </ol>
+    <div class="loop__stage" aria-hidden="true">
+      <img class="loop__fallback" src="assets/img/scan-mesh.jpg" width="900" height="960" loading="lazy" alt="">
+      <canvas class="loop__canvas"></canvas>
+      <div class="co tag" data-x="-0.075" data-v="1" data-on="-0.3,0.4" data-side="r"><span>Length 270 mm</span></div>
+      <div class="co tag" data-x="0.192" data-v="0.66" data-on="-0.26,0.4" data-side="r"><span>Forefoot 100 mm</span></div>
+      <div class="co tag" data-x="-0.1" data-v="0.42" data-on="-0.2,0.4" data-side="l"><span>Arch 21 mm</span></div>
+      <div class="co tag" data-x="0.122" data-v="0.1" data-on="-0.14,0.4" data-side="r"><span>Heel 65 mm</span></div>
+      <div class="co tag" data-x="0.034" data-v="0.708" data-on="1.05,1.45" data-side="r"><span>16 pressure sensors</span></div>
+      <div class="co tag" data-x="-0.012" data-v="0.455" data-on="1.1,1.45" data-side="l"><span>Motion unit</span></div>
+      <div class="co tag" data-x="-0.105" data-v="0.43" data-on="2.72,3.7" data-side="l"><span>Arch +4 mm</span></div>
+      <div class="co tag" data-x="0.118" data-v="0.1" data-on="2.8,3.7" data-side="r"><span>Heel cup +3.5 mm</span></div>
+      <div class="co tag" data-x="-0.11" data-v="0.705" data-on="2.88,3.7" data-side="l"><span>Softer inner forefoot</span></div>
+      <dl class="readout">
+        <div><dt class="tag">Activity</dt><dd data-r="act">Walk</dd></div>
+        <div><dt class="tag">Cadence</dt><dd><span data-r="cad">113</span> <small>spm</small></dd></div>
+        <div><dt class="tag">Contact</dt><dd><span data-r="con">657</span> <small>ms</small></dd></div>
+        <div><dt class="tag">Left / right</dt><dd data-r="bal">49 / 51</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="app" id="app" aria-labelledby="app-h">
+  <div class="wrap">
+    <div class="app__head">
+      <h2 id="app-h" class="d2 press" data-press>See what your feet have been saying.</h2>
+      <p class="lede">The sensors do the listening. The app does the translating, and it only speaks up when there's something worth changing.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="App views">
+      <button class="tab" role="tab" id="tab-live" aria-selected="true" aria-controls="console" data-tab="live" type="button"><b>Live map</b><span>Watch pressure travel heel to toe as it happens. Point at a sensor to read it.</span></button>
+      <button class="tab" role="tab" id="tab-compare" aria-selected="false" aria-controls="console" data-tab="compare" tabindex="-1" type="button"><b>Sport against everyday</b><span>See exactly where a match day asks more of you than a walk to work.</span></button>
+      <button class="tab" role="tab" id="tab-next" aria-selected="false" aria-controls="console" data-tab="next" tabindex="-1" type="button"><b>Your Second Pair</b><span>A short list of changes when they'd help. A clean bill when they wouldn't.</span></button>
+    </div>
+    <div class="console" id="console" role="tabpanel" aria-labelledby="tab-live">
+      <div class="console__map">
+        <canvas id="live-map" tabindex="0" role="img" aria-label="Pressure map of both feet. Use the arrow keys to read each sensor."></canvas>
+        <div class="console__top">
+          <fieldset data-acts>
+            <legend class="sr">Activity</legend>
+            <div class="seg">
+              <label><input type="radio" name="act" value="walk" id="act-walk" checked><span>Walk</span></label>
+              <label><input type="radio" name="act" value="run" id="act-run"><span>Run</span></label>
+              <label><input type="radio" name="act" value="court" id="act-court"><span>Court</span></label>
+              <label><input type="radio" name="act" value="stand" id="act-stand"><span>Stand</span></label>
+            </div>
+          </fieldset>
+          <p class="console__sample tag">Sample data</p>
+        </div>
+        <div class="console__foot">
+          <div class="legend tag" aria-hidden="true"><i></i><div><span>0</span><span data-leg="mid">155</span><span><span data-leg="max">310</span> kPa</span></div></div>
+          <p class="probe tag" aria-live="polite" data-probe></p>
+        </div>
+      </div>
+      <div class="phone" aria-label="Preview of the Volar app">
+        <div class="phone__screen">
+          <div class="scr is-on" data-scr="live">
+            <p class="scr__t">Live <span data-m="act">Walk</span></p>
+            <canvas class="scr__map" data-mini></canvas>
+            <dl class="kv">
+              <div><dt>Peak now</dt><dd><span data-m="peak">0</span> <small>kPa</small></dd></div>
+              <div><dt>Left / right</dt><dd data-m="bal">49 / 51</dd></div>
+              <div><dt>Cadence</dt><dd><span data-m="cad">113</span> <small>spm</small></dd></div>
+              <div><dt>Ground contact</dt><dd><span data-m="con">657</span> <small>ms</small></dd></div>
+            </dl>
+            <p class="scr__ok scr__week"><b>This week</b>38,260 steps read. Nothing needs changing.</p>
+          </div>
+          <div class="scr" data-scr="compare">
+            <p class="scr__t">Tennis vs everyday</p>
+            <div class="duo">
+              <figure><canvas data-peaks="walk"></canvas><figcaption>Everyday</figcaption></figure>
+              <figure><canvas data-peaks="court"></canvas><figcaption>Tennis</figcaption></figure>
+            </div>
+            <ul class="diff">
+              <li><b data-d="in">1.9×</b> inner forefoot load</li>
+              <li><b data-d="toe">1.6×</b> big toe load</li>
+              <li><b data-d="heel">0.8×</b> heel load</li>
+            </ul>
+          </div>
+          <div class="scr" data-scr="next">
+            <p class="scr__t">Second Pair</p>
+            <p class="scr__status">Ready. 41 days and 312,480 steps read.</p>
+            <ul class="rec">
+              <li><i>1</i><div><b>Inner forefoot</b><span>Softer lattice for court days</span></div></li>
+              <li><i>2</i><div><b>Inner arch</b><span>Raise by 4 mm</span></div></li>
+              <li><i>3</i><div><b>Heel cup</b><span>Deepen by 3.5 mm</span></div></li>
+            </ul>
+            <p class="scr__ok">Everyday shoes: fits well. Change nothing.</p>
+            <a class="scr__btn" href="#tune">Review and tune</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tune" id="tune" aria-labelledby="tune-h">
+  <div class="wrap tune__grid">
+    <div class="tune__copy">
+      <h2 id="tune-h" class="d2 press" data-press>Tune it before we print it.</h2>
+      <p class="lede">Your Second Pair arrives pre-set from your data. You still get the last word on shape and materials, and you can see every change before it's made.</p>
+    </div>
+    <div class="tune__stage">
+      <img class="tune__fallback" src="assets/img/lattice.jpg" width="1800" height="1040" loading="lazy" alt="Close view of a white printed footbed with a graded dimple lattice.">
+      <canvas class="tune__canvas" role="img" aria-label="3D model of an insole. It updates as you change the controls."></canvas>
+      <div class="lab tag" data-layer="cover"><span>Top cover <b data-n="cover">Suede-touch</b></span></div>
+      <div class="lab tag" data-layer="film"><span>Sensor film</span></div>
+      <div class="lab tag" data-layer="core"><span>Lattice core</span></div>
+      <div class="lab tag" data-layer="shell"><span>Shell <b data-n="shell">Carbon</b></span></div>
+      <p class="tune__hint tag" aria-hidden="true">Drag to turn</p>
+    </div>
+    <form class="panel" data-tuner aria-label="Insole controls">
+      <fieldset class="ctl">
+        <legend>View</legend>
+        <div class="chips">
+          <label><input type="radio" name="view" value="rest" id="view-rest" checked><span>Angle</span></label>
+          <label><input type="radio" name="view" value="top" id="view-top"><span>Top</span></label>
+          <label><input type="radio" name="view" value="side" id="view-side"><span>Side</span></label>
+          <label><input type="radio" name="view" value="layers" id="view-layers"><span>Layers</span></label>
+        </div>
+      </fieldset>
+      <div class="ctl">
+        <div class="ctl__top"><label for="t-arch">Arch height</label><output for="t-arch" id="o-arch">25 mm</output></div>
+        <div class="range"><input type="range" id="t-arch" name="arch" min="16" max="30" step="0.5" value="25"><i aria-hidden="true"></i></div>
+      </div>
+      <div class="ctl">
+        <div class="ctl__top"><label for="t-cup">Heel cup depth</label><output for="t-cup" id="o-cup">14.5 mm</output></div>
+        <div class="range"><input type="range" id="t-cup" name="cup" min="8" max="18" step="0.5" value="14.5"><i aria-hidden="true"></i></div>
+      </div>
+      <div class="ctl">
+        <div class="ctl__top"><label for="t-fore">Forefoot give</label><output for="t-fore" id="o-fore">Soft</output></div>
+        <div class="range"><input type="range" id="t-fore" name="fore" min="0" max="100" step="1" value="75"><i aria-hidden="true"></i></div>
+        <div class="ctl__ends" aria-hidden="true"><span>Firm</span><span>Soft</span></div>
+      </div>
+      <fieldset class="ctl">
+        <legend>Top cover</legend>
+        <div class="chips">
+          <label><input type="radio" name="cover" value="suede" id="cover-suede" checked><span><em style="background:#2c303b"></em>Suede-touch</span></label>
+          <label><input type="radio" name="cover" value="knit" id="cover-knit"><span><em style="background:#c9ceda"></em>Knit</span></label>
+          <label><input type="radio" name="cover" value="cork" id="cover-cork"><span><em style="background:#c9a57f"></em>Cork</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ctl">
+        <legend>Shell</legend>
+        <div class="chips">
+          <label><input type="radio" name="shell" value="carbon" id="shell-carbon" checked><span><em style="background:#1a1d24"></em>Carbon</span></label>
+          <label><input type="radio" name="shell" value="flex" id="shell-flex"><span><em style="background:#9aa5bf"></em>Flex</span></label>
+        </div>
+      </fieldset>
+      <div class="panel__row">
+        <label class="switch" for="t-heat"><input type="checkbox" role="switch" id="t-heat" name="heat" checked>Show pressure</label>
+        <button class="link" type="button" data-reset>Back to recommended</button>
+      </div>
+      <p class="rec-key"><i aria-hidden="true"></i>Marks show what your data recommends. Sample values.</p>
+    </form>
+  </div>
+</section>
+
+<section class="reel" aria-labelledby="reel-h">
+  <div class="wrap reel__head">
+    <h2 id="reel-h" class="d2 press" data-press>Made to disappear into your day.</h2>
+    <div class="reel__nav">
+      <button type="button" data-reel="prev" aria-label="Previous image"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3 5 9l6 6"/></svg></button>
+      <span class="reel__count tag" data-reel-count aria-live="polite">1 / 7</span>
+      <button type="button" data-reel="next" aria-label="Next image"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m7 3 6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="reel__track" data-reel-track tabindex="0" role="group" aria-label="Image gallery. Use the left and right arrow keys.">
+    <figure class="reel__item"><img src="assets/img/lattice.jpg" width="1800" height="1040" loading="lazy" alt="Close view of a white 3D-printed footbed with a graded dimple lattice."><figcaption>One printed lattice. It gets softer where the dimples open up.</figcaption></figure>
+    <figure class="reel__item"><img src="assets/img/step-a.jpg" width="985" height="1156" loading="lazy" alt="Two feet mid-stride in white printed footwear under loose blue trousers."><figcaption>From the first step it's already yours.</figcaption></figure>
+    <figure class="reel__item"><img src="assets/img/scan-mesh.jpg" width="900" height="960" loading="lazy" alt="A foot rendered as a 3D mesh beside its pressure print, with measured dimensions."><figcaption>The scan gives the shape. The sensors add the movement.</figcaption></figure>
+    <figure class="reel__item"><img src="assets/img/stand-a.jpg" width="1015" height="1156" loading="lazy" alt="A person standing in a light jacket and blue trousers wearing white printed footwear."><figcaption>Worn all day. Thought about never.</figcaption></figure>
+    <figure class="reel__item"><img src="assets/img/sole-map.jpg" width="568" height="800" loading="lazy" alt="A raised sole seen from below with a thermal pressure map across heel and forefoot."><figcaption>Every landing, read at the sole.</figcaption></figure>
+    <figure class="reel__item"><img src="assets/img/step-b.jpg" width="1000" height="1156" loading="lazy" alt="Feet crossing mid-step in white printed footwear."><figcaption>Light enough to forget you're being measured.</figcaption></figure>
+    <figure class="reel__item"><img src="assets/img/walk-b.jpg" width="1000" height="1156" loading="lazy" alt="A person walking toward the camera in a grey top and blue trousers."><figcaption>Built for the days you don't think about your feet.</figcaption></figure>
+  </div>
+</section>
+
+<section class="facts" id="faq" aria-labelledby="faq-h">
+  <div class="wrap facts__grid">
+    <div class="facts__copy">
+      <h2 id="faq-h" class="d2 press" data-press>The plain facts.</h2>
+      <p class="lede">Volar is in development. These are the numbers we're building to, and the questions people ask first.</p>
+    </div>
+    <div>
+      <dl class="spec">
+        <div><dt>Sensing</dt><dd>16 pressure sensors and a 6-axis motion unit in each insole</dd></div>
+        <div><dt>Battery</dt><dd>Days of wear per charge, not hours, on a flat charging mat</dd></div>
+        <div><dt>Profile</dt><dd>3 mm under the forefoot, 6.5 mm under the heel</dd></div>
+        <div><dt>Fits</dt><dd>EU 36 to 48, in any shoe with a removable insole</dd></div>
+        <div><dt>Made from</dt><dd>One-piece printed lattice, with knit, suede-touch or cork on top</dd></div>
+        <div><dt>Scan</dt><dd>Phone camera, about 30 seconds per foot</dd></div>
+        <p class="spec__note">Target spec for the first production run. Final numbers go to the waitlist first.</p>
+      </dl>
+      <div class="faq">
+        <details><summary>Do I have to charge them?</summary><p>Yes. We're building for days of wear per charge, not hours. Both insoles sit on a flat mat overnight, with nothing to clip to your laces and nothing to take apart.</p></details>
+        <details><summary>How good is a phone scan, really?</summary><p>Good enough to fit your First Pair: length and width to within a few millimetres. Arch height is the hardest thing for any scan to get right, because your arch changes shape the moment you put weight on it. That's exactly what the sensors are for.</p></details>
+        <details><summary>What if the First Pair already fits?</summary><p>Then the app says so and you keep wearing it. A recommendation only appears when the data shows a change would help, and it comes back if your training changes.</p></details>
+        <details><summary>What happens to the pair I send back?</summary><p>It goes back in the box your Second Pair arrives in. We recover the electronics and reprocess as much of the lattice as we can. It's a trade-in, and there's no monthly plan.</p></details>
+        <details><summary>Who can see my data?</summary><p>You. We ask before collecting anything, your pressure and movement data stay in your account, and we don't sell them. You can export or delete everything whenever you like.</p></details>
+        <details><summary>Is Volar a medical device?</summary><p>No. Volar is built for comfort and for sport. It doesn't diagnose, treat or prevent any condition. If you have foot pain or a medical concern, see a clinician first.</p></details>
+        <details><summary>What will it cost, and when?</summary><p>We'll share pricing, dates and how the trade-in works with the waitlist before anyone else. Joining costs nothing and commits you to nothing. This isn't a crowdfunding campaign.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="end" id="join" aria-labelledby="end-h">
+  <div class="end__panel" data-joinbox>
+    <canvas class="end__steps" aria-hidden="true"></canvas>
+    <h2 id="end-h" class="press" data-press>Take the first step. We'll take notes.</h2>
+    <p class="lede">Join the waitlist for first access to the opening production run. We'll write when scanning opens, and not before.</p>
+    <form class="join" data-join novalidate>
+      <label class="sr" for="email-end">Email address</label>
+      <input id="email-end" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Email address" required>
+      <button class="btn btn--light" type="submit">Join waitlist</button>
+    </form>
+    <p class="join__done" role="status">You're on the list.</p>
+    <p class="join__note" data-join-note>No payment today. One email when scanning opens.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <div class="foot__brand">
+    <a class="brand" href="#top" aria-label="Volar, back to top">volar<i aria-hidden="true"></i></a>
+    <p class="foot__def"><b>volar</b> <i>adjective.</i> Of the sole of the foot. In Spanish, a verb: to fly.</p>
+  </div>
+  <nav class="foot__links" aria-label="Footer">
+    <a href="#loop">How it works</a>
+    <a href="#app">The app</a>
+    <a href="#tune">Tune it</a>
+    <a href="#faq">Questions</a>
+    <button class="link foot__motion" type="button" data-motion aria-pressed="false">Pause motion</button>
+  </nav>
+  <p class="foot__note">Concept site. Volar is not a medical device. Footage and photography are reference placeholders, and every reading shown is sample data.</p>
+</footer>
+
+<script src="vendor/three.min.js" defer></script>
+<script src="js/pressure.js" defer></script>
+<script src="js/insole.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

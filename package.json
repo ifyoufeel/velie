@@ -1,0 +1,12 @@
+{
+  "name": "volar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Volar waitlist landing page: sensor insoles that learn how you move.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=20.11" }
+}
